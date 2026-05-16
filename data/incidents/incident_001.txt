@@ -1,0 +1,16 @@
+Incident ID: INC-1042
+
+Title:
+Kubernetes Pods Restarting During Peak Traffic
+
+Description:
+Multiple Kubernetes pods entered CrashLoopBackOff state during heavy traffic spikes during the evening sale campaign.
+
+Root Cause:
+Memory limits configured for the recommendation-service containers were too low under concurrent load.
+
+Resolution:
+Increased container memory allocation from 512MB to 2GB and enabled horizontal pod autoscaling.
+
+Prevention:
+Configured Prometheus alerts for memory saturation and implemented load testing before production releases.

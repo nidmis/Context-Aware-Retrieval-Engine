@@ -1,0 +1,5 @@
+Incident ID: INC-NOISE-002
+Title: DB Connection Connectivity Error
+Description: Connection pool is full and users see errors when trying to connect to the DB.
+Root Cause: The database reached the maximum number of concurrent connections.
+Resolution: Modified the connection string to use a larger pool.

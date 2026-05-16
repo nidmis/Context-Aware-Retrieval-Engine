@@ -1,0 +1,16 @@
+Incident ID: INC-1092
+
+Title:
+Authentication Service Timeout Failures
+
+Description:
+Users were unable to authenticate during regional network instability.
+
+Root Cause:
+Authentication microservice dependency on external identity provider exceeded timeout thresholds.
+
+Resolution:
+Implemented retry logic with exponential backoff and increased timeout settings.
+
+Prevention:
+Added regional failover support and synthetic monitoring checks.

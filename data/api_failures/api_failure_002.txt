@@ -1,0 +1,13 @@
+API Failure Report: Authentication Token Expiry
+
+Error Code:
+HTTP 401
+
+Description:
+Users were logged out unexpectedly during active sessions.
+
+Root Cause:
+Token refresh service failed because of Redis synchronization delay.
+
+Resolution:
+Improved token refresh scheduling and added Redis replication monitoring.

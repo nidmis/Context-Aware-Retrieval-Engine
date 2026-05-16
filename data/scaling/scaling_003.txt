@@ -1,0 +1,10 @@
+Scaling Guide: CDN Traffic Offloading
+
+Objective:
+Reduce backend server load using content delivery network caching.
+
+Benefits:
+Improved global response latency and reduced origin server bandwidth usage.
+
+Best Practice:
+Cache static assets aggressively while preserving dynamic API freshness.

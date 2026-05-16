@@ -1,0 +1,13 @@
+Deployment Guide: Container Image Security Validation
+
+Requirement:
+All container images must pass vulnerability scanning before deployment.
+
+Tools:
+Use Trivy and Clair for image scanning.
+
+Critical Checks:
+Verify no critical CVEs are present.
+
+Deployment Policy:
+Reject deployment pipeline execution if critical vulnerabilities are detected.

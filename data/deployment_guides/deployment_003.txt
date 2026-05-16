@@ -1,0 +1,13 @@
+Deployment Guide: Database Migration Execution
+
+Preparation:
+Create database backup before migration.
+
+Execution:
+Run migration scripts during low traffic periods.
+
+Validation:
+Verify schema updates and ensure indexes are rebuilt correctly.
+
+Rollback Plan:
+Restore backup and revert schema changes if migration validation fails.

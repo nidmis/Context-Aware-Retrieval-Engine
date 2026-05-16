@@ -1,0 +1,13 @@
+Monitoring Alert: Elevated HTTP 503 Errors
+
+Alert Condition:
+HTTP 503 error rate exceeded SLA threshold.
+
+Affected Gateway:
+api-gateway
+
+Symptoms:
+Users received temporary service unavailable responses.
+
+Recommended Action:
+Check upstream service availability and load balancer health.

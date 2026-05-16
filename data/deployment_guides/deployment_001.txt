@@ -1,0 +1,16 @@
+Deployment Guide: Kubernetes Rollback Procedure
+
+Step 1:
+Identify the failed deployment version using kubectl rollout history.
+
+Step 2:
+Execute kubectl rollout undo deployment recommendation-service.
+
+Step 3:
+Verify pod health and traffic recovery.
+
+Step 4:
+Monitor logs and metrics for 30 minutes after rollback.
+
+Best Practice:
+Always perform rollback testing in staging before production deployment.

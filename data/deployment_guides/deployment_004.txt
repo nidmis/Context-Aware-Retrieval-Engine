@@ -1,0 +1,13 @@
+Deployment Guide: Canary Release Configuration
+
+Objective:
+Release application updates gradually to a small percentage of users.
+
+Steps:
+Deploy canary version with 5 percent traffic allocation.
+
+Monitor application metrics including response latency and HTTP 5xx rates.
+
+Increase traffic incrementally if no errors are detected.
+
+Rollback immediately if error thresholds exceed SLA limits.

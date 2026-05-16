@@ -1,0 +1,13 @@
+Scaling Guide: Load Balancer Optimization
+
+Objective:
+Distribute incoming traffic evenly across service instances.
+
+Configuration:
+Enable health checks and session stickiness only where required.
+
+Monitoring:
+Track backend latency and connection distribution metrics.
+
+Best Practice:
+Use regional failover load balancers for high availability.

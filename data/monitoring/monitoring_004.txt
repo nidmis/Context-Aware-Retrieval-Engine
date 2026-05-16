@@ -1,0 +1,13 @@
+Monitoring Alert: Disk Space Exhaustion
+
+Alert Condition:
+Persistent volume usage exceeded 85 percent.
+
+Affected Service:
+logging-service
+
+Impact:
+Log ingestion failures and delayed analytics processing.
+
+Recommended Action:
+Expand storage volume and archive historical logs.

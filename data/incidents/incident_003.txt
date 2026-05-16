@@ -1,0 +1,16 @@
+Incident ID: INC-1071
+
+Title:
+Redis Cache Eviction During Traffic Surge
+
+Description:
+Cache hit rates dropped significantly causing higher latency for product search requests.
+
+Root Cause:
+Redis memory reached maximum configured threshold leading to aggressive key eviction.
+
+Resolution:
+Scaled Redis cluster nodes and optimized cache expiration policies.
+
+Prevention:
+Configured Redis memory alerts and introduced cache usage dashboards.

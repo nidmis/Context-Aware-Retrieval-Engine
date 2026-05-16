@@ -1,0 +1,15 @@
+Deployment Guide: Blue-Green Deployment Strategy
+
+Overview:
+Blue-green deployment reduces downtime during releases.
+
+Process:
+Deploy new application version in parallel environment.
+
+Switch traffic using load balancer routing once health checks pass.
+
+Rollback:
+Redirect traffic back to previous stable environment if failures occur.
+
+Monitoring:
+Track latency, error rate, and CPU utilization during transition.

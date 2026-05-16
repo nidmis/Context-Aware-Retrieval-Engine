@@ -1,0 +1,11 @@
+Monitoring Alert: Memory Saturation
+Alert Condition:
+Container memory usage exceeded configured threshold.
+
+Affected Environment:
+production-cluster-east
+
+Symptoms:
+Pods restarted automatically because of OOMKilled events.
+
+Recommended Action:

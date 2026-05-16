@@ -1,0 +1,178 @@
+[
+  {
+    "query": "How does the system handle peak load?",
+    "strategy_a": [
+      "scaling_005.txt",
+      "scaling_003.txt",
+      "monitoring_001.txt"
+    ],
+    "strategy_b": [
+      "scaling_005.txt",
+      "monitoring_001.txt",
+      "scaling_003.txt"
+    ],
+    "metrics_b": {
+      "precision@3": 0.0,
+      "recall@3": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "latency_ms": 14.48,
+      "diversity_score": 0.5836,
+      "composite": 0.1459
+    }
+  },
+  {
+    "query": "database connection pool exhaustion",
+    "strategy_a": [
+      "incident_002.txt",
+      "noise_db_02.txt",
+      "noise_db_01.txt"
+    ],
+    "strategy_b": [
+      "incident_002.txt",
+      "scaling_002.txt",
+      "noise_db_02.txt"
+    ],
+    "metrics_b": {
+      "precision@3": 0.3333,
+      "recall@3": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 27.3,
+      "diversity_score": 0.5972,
+      "composite": 0.7993
+    }
+  },
+  {
+    "query": "Kubernetes pods are restarting randomly during the sale",
+    "strategy_a": [
+      "incident_001.txt",
+      "monitoring_002.txt",
+      "deployment_001.txt"
+    ],
+    "strategy_b": [
+      "incident_001.txt",
+      "deployment_001.txt",
+      "monitoring_002.txt"
+    ],
+    "metrics_b": {
+      "precision@3": 0.3333,
+      "recall@3": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 35.44,
+      "diversity_score": 0.4049,
+      "composite": 0.7512
+    }
+  },
+  {
+    "query": "deployment pipeline failing after code merge",
+    "strategy_a": [
+      "deployment_001.txt",
+      "deployment_003.txt",
+      "noise_distractor_01.txt"
+    ],
+    "strategy_b": [
+      "deployment_001.txt",
+      "deployment_002.txt",
+      "api_failure_005.txt"
+    ],
+    "metrics_b": {
+      "precision@3": 0.3333,
+      "recall@3": 0.5,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 31.23,
+      "diversity_score": 0.7848,
+      "composite": 0.7962
+    }
+  },
+  {
+    "query": "latency bottleneck in memory store",
+    "strategy_a": [
+      "incident_003.txt",
+      "monitoring_003.txt",
+      "scaling_002.txt"
+    ],
+    "strategy_b": [
+      "incident_003.txt",
+      "monitoring_002.txt",
+      "deployment_004.txt"
+    ],
+    "metrics_b": {
+      "precision@3": 0.3333,
+      "recall@3": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 32.3,
+      "diversity_score": 0.7122,
+      "composite": 0.828
+    }
+  },
+  {
+    "query": "HTTP 504 gateway timeout on checkout endpoint",
+    "strategy_a": [
+      "api_failure_001.txt",
+      "monitoring_005.txt",
+      "api_failure_004.txt"
+    ],
+    "strategy_b": [
+      "api_failure_001.txt",
+      "incident_002.txt",
+      "monitoring_005.txt"
+    ],
+    "metrics_b": {
+      "precision@3": 0.3333,
+      "recall@3": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 39.53,
+      "diversity_score": 0.5895,
+      "composite": 0.7974
+    }
+  },
+  {
+    "query": "how to rollback a broken production release",
+    "strategy_a": [
+      "deployment_001.txt",
+      "deployment_003.txt",
+      "deployment_004.txt"
+    ],
+    "strategy_b": [
+      "deployment_001.txt",
+      "incident_002.txt",
+      "incident_003.txt"
+    ],
+    "metrics_b": {
+      "precision@3": 0.3333,
+      "recall@3": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 80.58,
+      "diversity_score": 0.8195,
+      "composite": 0.8549
+    }
+  },
+  {
+    "query": "CPU utilization alert threshold reached",
+    "strategy_a": [
+      "monitoring_001.txt",
+      "monitoring_005.txt",
+      "monitoring_004.txt"
+    ],
+    "strategy_b": [
+      "monitoring_001.txt",
+      "monitoring_005.txt",
+      "scaling_001.txt"
+    ],
+    "metrics_b": {
+      "precision@3": 0.3333,
+      "recall@3": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "latency_ms": 21.69,
+      "diversity_score": 0.6878,
+      "composite": 0.8219
+    }
+  }
+]

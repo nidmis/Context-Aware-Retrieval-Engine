@@ -1,0 +1,13 @@
+Monitoring Alert: High CPU Utilization
+
+Alert Condition:
+CPU utilization exceeded 90 percent for 10 minutes.
+
+Affected Service:
+payment-service
+
+Impact:
+Increased request latency and delayed transaction processing.
+
+Recommended Action:
+Scale application replicas and investigate long-running requests.

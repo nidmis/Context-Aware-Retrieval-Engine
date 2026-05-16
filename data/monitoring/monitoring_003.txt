@@ -1,0 +1,13 @@
+Monitoring Alert: API Latency Spike
+
+Alert Condition:
+API response latency exceeded 2 seconds.
+
+Affected Endpoint:
+/api/v1/orders
+
+Possible Causes:
+Database lock contention and cache misses.
+
+Recommended Action:
+Analyze slow SQL queries and review cache configuration.

@@ -1,0 +1,13 @@
+API Failure Report: Rate Limit Enforcement Failure
+
+Error Code:
+HTTP 429
+
+Description:
+Abnormal request spikes bypassed configured API rate limits.
+
+Root Cause:
+Misconfigured API gateway throttling policy.
+
+Resolution:
+Updated gateway rate limiting rules and deployed traffic filtering.

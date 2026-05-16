@@ -1,0 +1,5 @@
+Incident ID: INC-NOISE-001
+Title: Database Connection Issue
+Description: Users are reporting intermittent connection failures to the primary database.
+Root Cause: Connection pool size exceeded during peak hours.
+Resolution: Increased max connections in the config.

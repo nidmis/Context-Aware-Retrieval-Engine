@@ -1,0 +1,13 @@
+Scaling Guide: Database Read Replica Expansion
+
+Objective:
+Reduce read latency during high traffic periods.
+
+Implementation:
+Deploy additional PostgreSQL read replicas.
+
+Monitoring:
+Track replication lag and query response times.
+
+Warning:
+Excessive replication lag may cause stale data visibility.

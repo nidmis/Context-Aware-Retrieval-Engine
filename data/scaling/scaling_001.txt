@@ -1,0 +1,12 @@
+Scaling Guide: Horizontal Pod Autoscaling
+
+Objective:
+Automatically scale Kubernetes pods based on CPU utilization.
+
+Configuration:
+Minimum replicas: 3
+Maximum replicas: 20
+Target CPU utilization: 70 percent
+
+Best Practice:
+Combine autoscaling with cluster autoscaler for infrastructure efficiency.

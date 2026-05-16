@@ -1,0 +1,42 @@
+[
+    {
+        "query": "How does the system handle peak load?",
+        "relevant": ["scaling_001.txt"],
+        "description": "Tests intent filtering - should ignore deployment guide noise and pick scaling guide"
+    },
+    {
+        "query": "database connection pool exhaustion",
+        "relevant": ["incident_002.txt"],
+        "description": "Tests MMR diversification - should handle redundant noise documents for DB issues"
+    },
+    {
+        "query": "Kubernetes pods are restarting randomly during the sale",
+        "relevant": ["incident_001.txt"],
+        "description": "Tests troubleshooting intent - should retrieve K8s pod crash incident"
+    },
+    {
+        "query": "deployment pipeline failing after code merge",
+        "relevant": ["deployment_001.txt", "deployment_003.txt"],
+        "description": "Tests deployment intent - should retrieve rollback / CI-CD guides"
+    },
+    {
+        "query": "latency bottleneck in memory store",
+        "relevant": ["incident_003.txt"],
+        "description": "Tests Query Expansion (Redis/Cache synonyms) and Multi-Query Decomposition"
+    },
+    {
+        "query": "HTTP 504 gateway timeout on checkout endpoint",
+        "relevant": ["api_failure_001.txt"],
+        "description": "Tests Entity Extraction (504, checkout) and BM25 hybrid keyword matching"
+    },
+    {
+        "query": "how to rollback a broken production release",
+        "relevant": ["deployment_001.txt"],
+        "description": "Tests specific action retrieval (rollback) vs general deployment info"
+    },
+    {
+        "query": "CPU utilization alert threshold reached",
+        "relevant": ["monitoring_001.txt"],
+        "description": "Tests monitoring intent and technical metric matching"
+    }
+]

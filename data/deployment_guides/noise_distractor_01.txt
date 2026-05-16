@@ -1,0 +1,4 @@
+Deployment Guide: Legacy Web App
+Description: Instructions for deploying the legacy web application. 
+Note: During peak load, you might need to scale the instances manually, but this guide focuses on the initial deployment and setting up the pipeline for code merge.
+Category: deployment_guides

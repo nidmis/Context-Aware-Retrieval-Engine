@@ -1,0 +1,16 @@
+Incident ID: INC-1114
+
+Title:
+Message Queue Processing Delays
+
+Description:
+Background order processing jobs accumulated causing delayed customer notifications.
+
+Root Cause:
+Kafka consumer group lag increased because of insufficient worker instances.
+
+Resolution:
+Scaled worker deployment replicas and optimized batch processing configuration.
+
+Prevention:
+Added Kafka lag monitoring and automatic worker scaling rules.

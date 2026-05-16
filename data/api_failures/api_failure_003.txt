@@ -1,0 +1,13 @@
+API Failure Report: Inventory Service Unavailable
+
+Error Code:
+HTTP 503
+
+Description:
+Inventory API failed to respond during flash sale traffic.
+
+Root Cause:
+Inventory database replicas became overloaded.
+
+Resolution:
+Scaled database read replicas and enabled request throttling.

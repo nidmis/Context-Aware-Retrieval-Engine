@@ -1,0 +1,10 @@
+Scaling Guide: Queue Worker Autoscaling
+
+Objective:
+Scale background workers dynamically based on Kafka queue lag.
+
+Implementation:
+Use custom metrics adapter for queue depth monitoring.
+
+Recommended Threshold:
+Scale additional workers if queue lag exceeds 5000 messages.

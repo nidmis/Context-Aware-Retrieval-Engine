@@ -1,0 +1,13 @@
+API Failure Report: Internal Server Error
+
+Error Code:
+HTTP 500
+
+Description:
+Order confirmation API returned intermittent internal server errors.
+
+Root Cause:
+Unhandled null pointer exception in order processing service.
+
+Resolution:
+Patched application code and added exception handling middleware.
